@@ -1,0 +1,153 @@
+/* BASE COLOR THEME */
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* INPUT FORM STYLES */
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    flex-grow: 1;
+}
+
+.form-group label {
+    display: none; /* Hidden visually, but screen readers read it! */
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* FILTER BUTTONS ROW */
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.filter-btn {
+    background-color: #e2e8f0;
+    color: #4a5568;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.filter-btn:hover {
+    background-color: #cbd5e0;
+}
+
+.filter-btn.active {
+    background-color: #0056b3;
+    color: white;
+}
+
+/* THE TASK LIST ITEMS */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    border-bottom: 1px solid #e2e8f0;
+    gap: 10px;
+}
+
+.task-text {
+    flex-grow: 1;
+    font-size: 1.1rem;
+}
+
+/* Strikethrough for completed items */
+li.completed .task-text {
+    text-decoration: line-line-through;
+    color: #a0aec0;
+}
+
+/* Control buttons inside list items */
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+.complete-btn {
+    background-color: #007bff;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+/* Screen reader shortcut helpers */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
